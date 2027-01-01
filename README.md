@@ -4,6 +4,14 @@
 
 **ANMA Energy** helps solar installers, engineers and system owners compare equipment, plan a system and monitor supported inverters. ANMA Electric develops the platform in Ukraine.
 
+## Mobile web preview
+
+| Equipment library | 3D gallery | Dashboard templates |
+| :---: | :---: | :---: |
+| [![Equipment library](assets/web-0.png)](assets/web-0.png) | [![3D gallery](assets/web-2.png)](assets/web-2.png) | [![Dashboard templates](assets/web-4.png)](assets/web-4.png) |
+
+[View Android screenshots](#android-preview) · Select any screenshot to enlarge it.
+
 This is the official public home for user guides, release notes, compatibility reports and feedback. The application source code and equipment database are private.
 
 ## Start with a model number
@@ -32,6 +40,14 @@ Suppose you have a quote for a hybrid inverter and want to know which battery to
 | **Web** | [Open in a browser](https://app.anma-electric.com.ua/) on desktop or mobile. Some features depend on your account or subscription. |
 | **Google Play** | Publication in preparation. No public testing link yet. |
 | **iOS** | Planned. Use the web platform on iPhone in the meantime. |
+
+## Android preview
+
+Captured in an Android emulator using an earlier build with the Ukrainian interface. Navigation and catalog totals may differ in the current release.
+
+| Browse categories | Compare equipment | Explore dashboards |
+| :---: | :---: | :---: |
+| [![Browse categories](assets/android-0.png)](assets/android-0.png) | [![Compare equipment](assets/android-1.png)](assets/android-1.png) | [![Explore dashboards](assets/android-3.png)](assets/android-3.png) |
 
 ## Help improve ANMA Energy
 
