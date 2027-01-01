@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 244" role="img" aria-label="ANMA Energy — Solar equipment and monitoring">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#213748"/></pattern></defs>
+<rect width="1100" height="244" rx="22" fill="#090f16"/>
+<rect x="622" width="478" height="244" rx="22" fill="url(#grid)"/>
+<g font-family="Arial,sans-serif"><text x="50" y="56" font-size="16" fill="#8eafc5" letter-spacing="5">ANMA ELECTRIC</text>
+<text x="46" y="140" font-size="76" font-weight="bold" fill="#ff8b35">ANMA<tspan fill="#f4f8fb"> Energy</tspan></text>
+<text x="50" y="194" font-size="25" fill="#aac3d5">Solar equipment and monitoring</text></g>
+<g fill="#112131" stroke="#83d8ef" stroke-width="3" stroke-linejoin="round"><path d="M608 135H761M845 135H1080" stroke-dasharray="7 7"/>
+<path d="M648 98H738L719 164H629ZM640 131H728M678 98L659 164M708 98L689 164M674 164V179M651 179H697"/>
+<rect x="776" y="48" width="118" height="148" rx="16"/><rect x="803" y="65" width="64" height="29" rx="5"/><path d="M777 164H893M808 196V209M834 196V209M860 196V209"/>
+<rect x="954" y="88" width="82" height="94" rx="8"/><path d="M971 88V79H984V88M1006 88V79H1019V88"/>
+<path d="M969 111H1021M969 134H1021M969 157H1021" stroke="#50daa6" stroke-width="9"/></g>
+<path d="M842 104L813 138H832L826 158L856 123H837Z" fill="#ff8b35"/></svg>

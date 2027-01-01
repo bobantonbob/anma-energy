@@ -1,0 +1,25 @@
+name: Report a bug
+description: Describe a problem with Android or the website.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Remove account details, serial numbers, network addresses and private logs.
+  - type: input
+    id: field0
+    attributes:
+      label: "Platform, OS and app version"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "Expected and actual results"
+    validations:
+      required: true

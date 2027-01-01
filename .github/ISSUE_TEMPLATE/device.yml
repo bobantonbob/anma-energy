@@ -1,0 +1,25 @@
+name: Request device support
+description: Suggest a model for the library or ANMA Connect.
+title: "[Device] "
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Remove account details, serial numbers, network addresses and private logs.
+  - type: input
+    id: field0
+    attributes:
+      label: "Manufacturer and exact model"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "What would you like to use this device for?"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "Public manufacturer link or datasheet"
+    validations:
+      required: false
