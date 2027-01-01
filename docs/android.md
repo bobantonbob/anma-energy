@@ -2,6 +2,14 @@
 
 [Download APK 0.42.0 from GitHub](https://github.com/bobantonbob/anma-energy/releases/download/v0.42.0/ANMA-Energy-0.42.0-56.apk) · [Download from ANMA Electric](https://app.anma-electric.com.ua/accounts/app/android/) · [Back to overview](../README.md)
 
+## What you can do on Android
+
+On Android 8.0 or later, compare equipment and save specifications for a site visit. Open **Inverter** to monitor a supported installation in ANMA Connect. Home Assistant is optional.
+
+[![Power flow panel with sample readings](../assets/android-0.png)](../assets/android-0.png)
+
+[Connect over Wi-Fi](connect.md#local-wi-fi) · [Connect remotely with Tailscale](connect.md#remote-access-with-tailscale)
+
 ## Install or update
 
 1. Use the GitHub APK link above on your phone. The alternative ANMA Electric website download requires sign-in.
@@ -18,6 +26,16 @@ d69f2f9714d30b0b78ce9f589981bf73dbf5eeea724854596ef9524404669f3a
 ```
 
 This digest applies only to that APK. Future builds will have different digests.
+
+## Customize the inverter panel
+
+Tap the gear on the flow panel. Under **Style**, choose a theme, adjust the text size and set the power scale. The scale changes the gauges while the measured values stay the same. Turn **Motion** off for a still diagram.
+
+| Style | Photo |
+| :---: | :---: |
+| [![Custom palette and power scale](../assets/android-1.png)](../assets/android-1.png) | [![Photo selection and tint](../assets/android-3.png)](../assets/android-3.png) |
+
+Under **Photo**, choose a preset or select **My photo**. Adjust **Tint** until the readings are easy to see. Tap **Done** to return to the panel. These English previews use the panel from APK 0.42.0 and sample data.
 
 ## Before going offline
 

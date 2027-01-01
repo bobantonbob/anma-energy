@@ -43,11 +43,15 @@ Suppose you have a quote for a hybrid inverter and want to know which battery to
 
 ## Android preview
 
-Captured in an Android emulator using an earlier build with the Ukrainian interface. Navigation and catalog totals may differ in the current release.
+Open **Inverter** in ANMA Energy for Android 8.0 or later. ANMA Connect shows solar production, home consumption, battery charging or discharge, and grid import or export on supported systems.
 
-| Browse categories | Compare equipment | Explore dashboards |
+| Power flow | Theme and power scale | Background photo |
 | :---: | :---: | :---: |
-| [![Browse categories](assets/android-0.png)](assets/android-0.png) | [![Compare equipment](assets/android-1.png)](assets/android-1.png) | [![Explore dashboards](assets/android-3.png)](assets/android-3.png) |
+| [![Solar, grid, battery and home power](assets/android-0.png)](assets/android-0.png) | [![Colors, scale and motion controls](assets/android-1.png)](assets/android-1.png) | [![Background gallery and tint slider](assets/android-3.png)](assets/android-3.png) |
+
+These screenshots show the English panel bundled with APK 0.42.0 using sample readings. Select any image to enlarge it.
+
+[Install or update](docs/android.md) · [Local Wi-Fi](docs/connect.md#local-wi-fi) · [Remote access with Tailscale](docs/connect.md#remote-access-with-tailscale) · [Report a test](docs/connect.md#compatibility-reports)
 
 ## Help improve ANMA Energy
 

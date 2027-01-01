@@ -2,7 +2,39 @@
 
 [Back to overview](../README.md)
 
-Use ANMA Connect on Android to check live readings from supported equipment on your local network. Your phone must be able to reach the device or logger.
+[Install ANMA Energy for Android](android.md) and open **Inverter**. Start on site to verify the logger address and protocol before setting up remote access.
+
+## Local Wi-Fi
+
+1. Join the same network as the logger. Leave **Tailscale · Remote access** off in ANMA Connect.
+2. Tap **Find by IP**. If the logger does not appear, find its local IP in the router’s device list and enter it manually.
+3. Check the port and device ID for your installation. The table gives starting values.
+4. Tap **Connect**. Look for **LIVE** and a timestamp that advances about every five seconds. If SolarMan cannot detect the serial number after 20 seconds, enter the Wi-Fi logger serial printed on its label.
+
+| Connection | Typical TCP port | Settings |
+| --- | --- | --- |
+| SolarMan V5 | 8899 | Leave Modbus TCP off. Try ID 1 and leave SN blank initially. |
+| Direct Modbus TCP | 502 | Enable Modbus TCP and use the configured unit ID. No logger SN is required. |
+
+## Remote access with Tailscale
+
+Keep logger ports off the public internet. Home Assistant is optional.
+
+### On site
+
+1. Choose an always-on router or computer that can reach the logger. Connect it to your Tailscale network and configure it as a [subnet router](https://tailscale.com/docs/features/subnet-routers). Enable IP forwarding on Linux.
+2. Advertise just the logger address, for example `192.168.0.100/32`. Replace the example with your logger IP and preserve existing routes.
+3. Approve the route for that gateway in the Tailscale admin console. Limit access to authorized devices and the required logger TCP port using your network access policy.
+
+### On the phone
+
+1. Install [Tailscale for Android](https://play.google.com/store/apps/details?id=com.tailscale.ipn), sign in to the same network and connect the VPN.
+2. In ANMA Connect enable **Tailscale · Remote access**. Enter the logger’s local IP and the port and ID verified on site. Leave **4via6** blank for a standard route. The gateway’s own Tailscale address belongs to the gateway, not the logger.
+3. Tap **Connect**. Test over mobile data with Wi-Fi off. If readings stop, check the gateway, route approval, VPN and access policy.
+
+### Two sites with the same logger IP
+
+Use [4via6](https://tailscale.com/docs/features/subnet-routers/4via6-subnets) for overlapping addresses. Assign a different site ID to each location. Enter the logger IPv4 address and site ID in Connect, tap **Show 4via6 route**, then advertise and approve the resulting /128 on the matching gateway. Keep the same site ID on the phone.
 
 ## Check your installation
 
