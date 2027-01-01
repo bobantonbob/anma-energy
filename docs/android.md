@@ -1,10 +1,10 @@
 # ANMA Energy for Android
 
-[Download from ANMA Electric](https://app.anma-electric.com.ua/accounts/app/android/) · [Back to overview](../README.md)
+[Download APK 0.42.0 from GitHub](https://github.com/bobantonbob/anma-energy/releases/download/v0.42.0/ANMA-Energy-0.42.0-56.apk) · [Download from ANMA Electric](https://app.anma-electric.com.ua/accounts/app/android/) · [Back to overview](../README.md)
 
 ## Install or update
 
-1. Open the download page in your phone's browser and sign in to ANMA Energy.
+1. Use the GitHub APK link above on your phone. The alternative ANMA Electric website download requires sign-in.
 2. Download the signed APK. If Android asks, allow installation from that browser only for the installation, then turn the permission back off.
 3. Open the APK. For updates, choose **Update** to keep existing app data. If Android reports a signature mismatch, stop and contact support before uninstalling.
 4. Sign in with your web account. For Google sign-in, select your account in the system browser and tap **Open ANMA Energy** within two minutes. If the handoff expires, start again from the app.

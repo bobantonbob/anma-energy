@@ -1,6 +1,6 @@
 ![ANMA Energy by ANMA Electric](assets/anma.svg)
 
-[Open the platform](https://app.anma-electric.com.ua/) · [Get Android](https://app.anma-electric.com.ua/accounts/app/android/) · [Release notes](https://github.com/bobantonbob/anma-energy/releases) · [Discussions](https://github.com/bobantonbob/anma-energy/discussions)
+[Open the platform](https://app.anma-electric.com.ua/) · [Download Android APK 0.42.0](https://github.com/bobantonbob/anma-energy/releases/download/v0.42.0/ANMA-Energy-0.42.0-56.apk) · [Release notes](https://github.com/bobantonbob/anma-energy/releases) · [Discussions](https://github.com/bobantonbob/anma-energy/discussions)
 
 **ANMA Energy** helps solar installers, engineers and system owners compare equipment, plan a system and monitor supported inverters. ANMA Electric develops the platform in Ukraine.
 
@@ -28,7 +28,7 @@ Suppose you have a quote for a hybrid inverter and want to know which battery to
 
 | Platform | Availability |
 | --- | --- |
-| **Android** | [Direct APK download](https://app.anma-electric.com.ua/accounts/app/android/) after sign-in · [Installation and offline guide](docs/android.md) |
+| **Android** | [Signed APK 0.42.0](https://github.com/bobantonbob/anma-energy/releases/download/v0.42.0/ANMA-Energy-0.42.0-56.apk) · No sign-in required to download · [Installation and offline guide](docs/android.md) |
 | **Web** | [Open in a browser](https://app.anma-electric.com.ua/) on desktop or mobile. Some features depend on your account or subscription. |
 | **Google Play** | Publication in preparation. No public testing link yet. |
 | **iOS** | Planned. Use the web platform on iPhone in the meantime. |
