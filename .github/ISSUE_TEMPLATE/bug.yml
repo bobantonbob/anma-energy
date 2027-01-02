@@ -1,5 +1,5 @@
 name: Report a bug
-description: Describe a problem with Android or the website.
+description: Describe a problem with Android, iOS or the website.
 title: "[Bug] "
 body:
   - type: markdown

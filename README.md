@@ -4,6 +4,8 @@
 
 **ANMA Energy** helps solar installers, engineers and system owners compare equipment, plan a system and monitor supported inverters. ANMA Electric develops the platform in Ukraine.
 
+**Test on iPhone** · [iOS 0.3.7 preview](https://github.com/bobantonbob/anma-energy/releases/tag/ios-v0.3.7) · [Installation guide](docs/ios.md) · [Screenshots](#ios-preview)
+
 ## Mobile web preview
 
 | Equipment library | 3D gallery | Dashboard templates |
@@ -39,7 +41,7 @@ Suppose you have a quote for a hybrid inverter and want to know which battery to
 | **Android** | [Signed APK 0.42.0](https://github.com/bobantonbob/anma-energy/releases/download/v0.42.0/ANMA-Energy-0.42.0-56.apk) · No sign-in required to download · [Installation and offline guide](docs/android.md) |
 | **Web** | [Open in a browser](https://app.anma-electric.com.ua/) on desktop or mobile. Some features depend on your account or subscription. |
 | **Google Play** | Publication in preparation. No public testing link yet. |
-| **iOS** | Planned. Use the web platform on iPhone in the meantime. |
+| **iOS** | [Download unsigned IPA 0.3.7](https://github.com/bobantonbob/anma-energy/releases/download/ios-v0.3.7/ANMA-Connect-0.3.7-unsigned.ipa) · iOS 15+ · [Sign on a computer before installing](docs/ios.md) |
 
 ## Android preview
 
@@ -53,6 +55,18 @@ These screenshots show the English panel bundled with APK 0.42.0 using sample re
 
 [Install or update](docs/android.md) · [Local Wi-Fi](docs/connect.md#local-wi-fi) · [Remote access with Tailscale](docs/connect.md#remote-access-with-tailscale) · [Report a test](docs/connect.md#compatibility-reports)
 
+## iOS preview
+
+Test ANMA Connect on your iPhone over local Wi-Fi. Watch solar, battery, grid and home power, customize the panel and review the power chart for today or the last hour. Choose English, Ukrainian, Russian, German, Spanish, Italian, French or Polish in the top bar.
+
+| Photo background | Dark theme | Service and calibration |
+| :---: | :---: | :---: |
+| [![Solar and battery flows over a solar farm](assets/ios-solar.png)](assets/ios-solar.png) | [![Dark panel with PV readings](assets/ios-dark.png)](assets/ios-dark.png) | [![Diagnostics, reserve and grid correction](assets/ios-service.png)](assets/ios-service.png) |
+
+English iPhone Simulator screenshots with sample data. Select a screenshot to enlarge it.
+
+**Testing requires a Mac or Windows PC, a USB cable and your own Apple Account.** Opening the unsigned IPA in Safari will not install it. [Install and connect](docs/ios.md) · [Share a test result](docs/ios.md#share-a-test-result)
+
 ## Help improve ANMA Energy
 
 - [Report a bug](https://github.com/bobantonbob/anma-energy/issues/new?template=bug.yml) with the version and steps to reproduce it.
@@ -63,7 +77,7 @@ These screenshots show the English panel bundled with APK 0.42.0 using sample re
 
 ## Roadmap
 
-Current priorities are Android testing, broader inverter compatibility and more interactive equipment guides. An iOS app is a longer-term goal. Release dates will be announced here when confirmed.
+Current priorities are Android and iOS testing, broader inverter compatibility and more interactive equipment guides.
 
 [Privacy](https://app.anma-electric.com.ua/legal/privacy/) · [Data and sources](https://app.anma-electric.com.ua/legal/data-sources/) · [ANMA Electric](https://anma-electric.com.ua/)
 
